@@ -1,0 +1,19 @@
+{
+  "name": "@redchili/quark-dl",
+  "version": "1.0.0",
+  "description": "Agent skill for listing and downloading public Quark Drive (pan.quark.cn) share links.",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "scripts/"
+  ],
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "quark",
+    "download-from-quark"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

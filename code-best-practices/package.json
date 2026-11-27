@@ -1,0 +1,21 @@
+{
+  "name": "@redchili/code-best-practices",
+  "version": "1.0.1",
+  "description": "Agent skill synthesizing deep-module / narrow-interface structural governance (deslop-please) with pragmatic GoF design patterns (code-design).",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "SKILL.zh.md",
+    "references/"
+  ],
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "code-design",
+    "deslop-please",
+    "architecture"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
