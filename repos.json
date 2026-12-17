@@ -1,0 +1,24 @@
+{
+  "repos": [
+    {
+      "name": "creative-video-skill",
+      "url": "https://github.com/LuoJiangYong/muse-video-skill",
+      "branch": "main"
+    },
+    {
+      "name": "ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust.git",
+      "branch": "main"
+    },
+    {
+      "name": "omniailab-ai-director",
+      "url": "https://github.com/tomatoparkdao/omniailab-ai-director.git",
+      "branch": "main"
+    },
+    {
+      "name": "xhs-check",
+      "url": "https://github.com/oil-oil/xhs-check",
+      "branch": "main"
+    }
+  ]
+}
