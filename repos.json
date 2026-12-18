@@ -1,8 +1,8 @@
 {
   "repos": [
     {
-      "name": "creative-video-skill",
-      "url": "https://github.com/LuoJiangYong/muse-video-skill",
+      "name": "image-prompt-reverse",
+      "url": "https://github.com/LunarXuan/image-prompt-reverse.git",
       "branch": "main"
     },
     {
