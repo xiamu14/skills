@@ -16,11 +16,6 @@
       "branch": "main"
     },
     {
-      "name": "ste-zh",
-      "url": "https://github.com/dualface/ste-zh.git",
-      "branch": "main"
-    },
-    {
       "name": "xhs-check",
       "url": "https://github.com/oil-oil/xhs-check",
       "branch": "main"
