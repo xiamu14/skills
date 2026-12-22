@@ -1,6 +1,11 @@
 {
   "repos": [
     {
+      "name": "antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "branch": "main"
+    },
+    {
       "name": "image-prompt-reverse",
       "url": "https://github.com/LunarXuan/image-prompt-reverse.git",
       "branch": "main"
